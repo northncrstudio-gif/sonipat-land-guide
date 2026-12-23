@@ -1,0 +1,23 @@
+{
+  "channel_slug": "sonipat-land-guide",
+  "channel_name": "Sonipat Land Guide",
+  "base_url": "https://northncrstudio-gif.github.io/sonipat-land-guide/",
+  "contact_email": "northncrstudio@gmail.com",
+  "collector_name": "",
+  "form_endpoint": "",
+  "retention": "",
+  "policy_date": "23 December 2026",
+  "areas": ["Abhi pakka nahi", "Sonipat sectors", "Kundli", "Rai", "Kharkhoda", "Gannaur"],
+  "checklist": [
+    ["Registry (sale deed)", "Bechne wale ka naam registry par hona chahiye."],
+    ["Jamabandi", "Zameen ka record jamabandi.nic.in par khud dekho."],
+    ["Mutation (intkaal)", "Record mein naam badla hai ya abhi purana hi hai?"],
+    ["Khasra number", "Kaagaz ka khasra aur mauke ki zameen ek hi ho."],
+    ["DTCP licence", "Colony ka licence tcpharyana.gov.in par milao."],
+    ["RERA registration", "Project ko haryanarera.gov.in par search karo."],
+    ["Loan ya case", "Zameen par bank ka loan ya court case to nahi?"],
+    ["Rasta aur naap", "Plot tak ka rasta aur plot ka size mauke par naapo."],
+    ["Poora kharcha", "Rate ke upar stamp duty, registration aur baaki charges jodo."],
+    ["Payment ka record", "Har payment bank se karo aur har payment ki receipt lo."]
+  ]
+}
