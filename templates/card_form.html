@@ -1,0 +1,13 @@
+    <h2>Poori checklist WhatsApp par lo</h2>
+    <form id="lead" data-endpoint="$endpoint" novalidate>
+      <div class="field"><label for="name">Aapka naam</label><input id="name" name="name" autocomplete="name" maxlength="80" required><p class="err" id="name-err"></p></div>
+      <div class="field"><label for="phone">WhatsApp number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" required><p class="err" id="phone-err"></p></div>
+      <div class="field"><label for="area">Kis area mein dekh rahe ho?</label><select id="area" name="location_pref">$areas</select></div>
+      <input type="hidden" name="utm_source"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content">
+      <label class="tick"><input type="checkbox" id="consent" name="consent" required><span id="consent-text">Haan, $collector mera naam aur number lekar mujhe WhatsApp par checklist bhej sakta hai.</span></label>
+      <p class="err" id="consent-err"></p>
+      <label class="tick"><input type="checkbox" id="contact" name="contact"><span id="contact-text">$collector mujhe Sonipat ke plots ke baare mein WhatsApp ya call bhi kar sakta hai. (Zaroori nahi)</span></label>
+      <button class="btn btn-light" type="submit">Checklist bhejo</button>
+      <p class="note">Aap kabhi bhi mana kar sakte ho. <a href="privacy.html">Privacy policy</a></p>
+      <p id="status" role="status"></p>
+    </form>
